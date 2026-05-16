@@ -1,0 +1,70 @@
+/* Typography */
+
+@font-face {
+  font-family: 'Poppins';
+  src: url('../../../../public/assets/font/Poppins-Regular.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  src: url('../../../../public/assets/font/Montserrat-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-normal);
+  color: var(--color-text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-tight);
+  color: var(--color-text-primary);
+}
+
+.text-primary {
+  color: var(--color-primary);
+}
+
+.text-secondary {
+  color: var(--color-text-secondary);
+}
+
+.heading-1 {
+  font-size: var(--font-size-4xl);
+}
+
+.heading-2 {
+  font-size: var(--font-size-3xl);
+}
+
+.heading-3 {
+  font-size: var(--font-size-2xl);
+}
+
+.body-large {
+  font-size: var(--font-size-lg);
+}
+
+.body-regular {
+  font-size: var(--font-size-md);
+}
+
+.body-small {
+  font-size: var(--font-size-sm);
+}

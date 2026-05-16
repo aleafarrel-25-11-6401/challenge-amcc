@@ -1,0 +1,181 @@
+/* Education Component */
+
+.education__header {
+  margin-bottom: var(--space-64);
+  text-align: center;
+}
+
+.education__label {
+  color: var(--color-primary);
+  font-family: var(--font-family-primary);
+  font-weight: var(--font-weight-bold);
+  text-transform: uppercase;
+  letter-spacing: var(--letter-spacing-wide);
+  margin-bottom: var(--space-8);
+}
+
+.education__title {
+  margin-bottom: var(--space-16);
+}
+
+.education__highlight {
+  color: var(--color-menu-active);
+}
+
+/* Timeline */
+
+.timeline {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: var(--space-24) 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.timeline__line {
+  position: absolute;
+  top: calc(var(--space-24) + var(--space-16));
+  bottom: 0;
+  left: var(--timeline-item-width);
+  transform: translateX(-50%);
+  width: var(--space-4);
+  background: var(--gradient-secondary);
+  z-index: 1;
+}
+
+.timeline__item {
+  width: var(--timeline-item-width);
+  padding-right: var(--space-80);
+  position: relative;
+  margin-bottom: var(--space-48);
+}
+
+.timeline__item:last-child {
+  margin-bottom: 0;
+}
+
+.timeline__card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border-subtle);
+  box-shadow: var(--shadow-education);
+  border-radius: var(--radius-card);
+  padding: var(--space-32);
+  text-align: right;
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+
+.timeline__marker {
+  position: absolute;
+  right: 0;
+  top: var(--space-16);
+  transform: translateX(50%);
+  width: var(--timeline-marker-size);
+  height: var(--timeline-marker-size);
+  background: var(--gradient-secondary);
+  border-radius: var(--radius-circle);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 3;
+  box-shadow: var(--shadow-sm);
+}
+
+.timeline__marker img {
+  width: 32px;
+  height: 32px;
+}
+
+/* Card Typography */
+
+.timeline__date {
+  color: var(--color-menu-active);
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-md);
+  margin-bottom: var(--space-8);
+}
+
+.timeline__title {
+  color: var(--color-text-primary);
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  margin-bottom: var(--space-4);
+}
+
+.timeline__subtitle {
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-md);
+  margin-bottom: var(--space-16);
+}
+
+.timeline__desc {
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-relaxed);
+  font-size: var(--font-size-md);
+}
+
+@media (max-width: 768px) {
+  .education__header {
+    margin-bottom: var(--space-48);
+  }
+
+  .education__title {
+    font-size: var(--font-size-2xl);
+    margin-bottom: var(--space-8);
+  }
+
+  .timeline {
+    padding: var(--space-24) 0;
+    padding-right: var(--space-80);
+  }
+
+  .timeline__line {
+    left: auto;
+    right: 32px;
+    transform: none;
+    top: 50px;
+  }
+
+  .timeline__item {
+    width: 100%;
+    padding-right: var(--space-16);
+    margin-bottom: var(--space-48);
+  }
+
+  .timeline__card {
+    padding: var(--space-24);
+    text-align: right;
+  }
+
+  .timeline__marker {
+    right: -48px;
+    top: 0;
+    transform: translateX(50%);
+    width: 52px;
+    height: 52px;
+  }
+
+  .timeline__marker img {
+    width: 26px;
+    height: 26px;
+  }
+
+  /* Typography tweaks */
+  .timeline__date {
+    font-size: var(--font-size-sm);
+  }
+
+  .timeline__title {
+    font-size: var(--font-size-lg);
+  }
+
+  .timeline__subtitle,
+  .timeline__desc {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+}

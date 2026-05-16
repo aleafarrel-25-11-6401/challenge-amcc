@@ -1,0 +1,82 @@
+/* Skills Component */
+
+.skills__header {
+  margin-bottom: var(--space-64);
+  text-align: center;
+}
+
+.skills__label {
+  color: var(--color-primary);
+  font-family: var(--font-family-primary);
+  font-weight: var(--font-weight-bold);
+  text-transform: uppercase;
+  letter-spacing: var(--letter-spacing-wide);
+  margin-bottom: var(--space-8);
+}
+
+.skills__title {
+  margin-bottom: var(--space-16);
+}
+
+.skills__desc {
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-tertiary);
+}
+
+.skills__highlight {
+  color: var(--color-menu-active);
+}
+
+.skills__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: var(--space-24);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .skills__header {
+    margin-bottom: var(--space-48);
+    padding-inline: var(--space-16);
+  }
+
+  .card--horizontal {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: var(--space-16) var(--space-20);
+    gap: var(--space-32);
+    border-radius: var(--radius-md);
+  }
+
+  .card--horizontal img {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    margin-right: var(--space-16);
+  }
+
+  .card__desc {
+    font-size: 14px;
+    line-height: 1.4;
+    margin: 0;
+  }
+
+  .skills__title {
+    font-size: var(--font-size-2xl);
+    margin-bottom: var(--space-8);
+  }
+
+  .skills__desc {
+    font-size: var(--font-size-xs);
+    line-height: 1.5;
+    max-width: 100%;
+    margin-inline: auto;
+  }
+
+  .skills__grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-48);
+    padding-inline: var(--space-32);
+  }
+}

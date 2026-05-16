@@ -1,0 +1,18 @@
+/* Main CSS Entry */
+
+/* Base & Tokens */
+@import './base/variable.css';
+@import './base/typography.css';
+@import './base/reset.css';
+@import './base/layout.css';
+
+/* Components */
+@import './components/navbar.css';
+@import './components/button.css';
+@import './components/hero.css';
+@import './components/skills.css';
+@import './components/education.css';
+@import './components/card.css';
+@import './components/projects.css';
+@import './components/contacts.css';
+@import './components/footer.css';

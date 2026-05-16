@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="src/assets/vendor/boxicons/css/boxicons.min.css">
+  <link rel="stylesheet" href="src/assets/css/main.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="container navbar__container">
+      <div class="navbar__logo">My.Portofolio</div>
+
+      <button class="navbar__toggle" id="navbar-toggle" aria-label="Toggle Menu">
+        <i class='bx bx-menu'></i>
+      </button>
+
+      <div class="navbar__menu" id="navbar-menu">
+        <ul class="navbar__nav">
+          <li><a href="#home" class="navbar__link">Home</a></li>
+          <li><a href="#skills" class="navbar__link">Skills</a></li>
+          <li><a href="#education" class="navbar__link">Education</a></li>
+          <li><a href="#projects" class="navbar__link">Projects</a></li>
+          <li><a href="#contact" class="navbar__link">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn btn--header navbar__btn">Hire Me</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero__container">
+        <div class="hero__content">
+          <h1 class="hero__title heading-1">Hey There,<br>I'm <span class="text-primary">Ihsan</span></h1>
+          <p class="hero__description body-regular">I am an experienced web developer with a passion for creating
+            innovative digital solutions. With expertise in both front-end and back-end development, I'm ready to help
+            you turn your ideas into reality.</p>
+          <div class="hero__actions">
+            <a href="#contact" class="btn btn--outline">Contact</a>
+            <a href="#projects" class="btn btn--primary">View Work <i class='bx bx-right-arrow-alt'></i></a>
+          </div>
+          <div class="hero__socials">
+            <a href="#" class="btn btn--icon-square" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+            <a href="#" class="btn btn--icon-square" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+            <a href="#" class="btn btn--icon-square" aria-label="Email"><i class='bx bx-envelope'></i></a>
+          </div>
+        </div>
+        <div class="hero__image-wrapper">
+          <div class="hero__image-container">
+            <img src="public/assets/img/profile.jpg" alt="Ihsan Profile" class="hero__image">
+            <div class="hero__floating-card hero__floating-card--tr">
+              <div class="hero__floating-card-title">10+</div>
+              <div class="hero__floating-card-subtitle">Projects Github</div>
+            </div>
+            <div class="hero__floating-card hero__floating-card--bl">
+              <div class="hero__floating-card-title">2+</div>
+              <div class="hero__floating-card-subtitle">Years Experience</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills">
+      <div class="container">
+        <div class="skills__header">
+          <div class="skills__label">SKILLS</div>
+          <h2 class="heading-2 skills__title">A modern <span class="skills__highlight">toolkit</span></h2>
+          <p class="body-regular text-secondary skills__desc">Battle-tested technologies | use to ship reliable
+            software.</p>
+        </div>
+        <div class="grid skills__grid">
+
+          <div class="card card--horizontal">
+            <img src="public/assets/img/html.png" alt="HTML" width="60" height="60">
+            <p class="card__desc body-regular">Defines the structure and content of a webpage.</p>
+          </div>
+
+          <div class="card card--horizontal">
+            <img src="public/assets/img/css.png" alt="CSS" width="60" height="60" class="icon-css-shape">
+            <p class="card__desc body-regular">Controls the visual style and layout of a webpage.</p>
+          </div>
+
+          <div class="card card--horizontal">
+            <img src="public/assets/img/js.png" alt="JavaScript" width="60" height="60" class="icon-js-shape">
+            <p class="card__desc body-regular">Adds interactivity and dynamic behavior to a webpage.</p>
+          </div>
+
+          <div class="card card--horizontal">
+            <img src="public/assets/img/tailwind.png" alt="Tailwind CSS" width="60" height="60">
+            <p class="card__desc body-regular">Provides utility classes for fast and flexible styling.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section education">
+      <div class="container">
+
+        <div class="education__header">
+          <div class="education__label">EDUCATION</div>
+          <h2 class="heading-2 education__title">Never stop <span class="education__highlight">learning</span></h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline__line"></div>
+
+          <!-- Item 1 -->
+          <div class="timeline__item">
+            <div class="timeline__card">
+              <div class="timeline__date">2021 - 2024</div>
+              <h3 class="timeline__title">SMAN 1 MANALAGI</h3>
+              <div class="timeline__subtitle">Science / Natural Sciences</div>
+              <p class="timeline__desc">Completed high school education with a focus on science track, building
+                foundational knowledge in mathematics, physics, and computer basics.</p>
+            </div>
+            <div class="timeline__marker">
+              <img src="public/assets/icon/graduation-cap.svg" alt="Graduation Cap">
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="timeline__item">
+            <div class="timeline__card">
+              <div class="timeline__date">2025 - Now</div>
+              <h3 class="timeline__title">University of AMIKOM Yogyakarta</h3>
+              <div class="timeline__subtitle">B.Sc in Computer Science</div>
+              <p class="timeline__desc">Specialization in Human-Computer Interaction.<br>GPA 3.9/4.0.</p>
+            </div>
+            <div class="timeline__marker">
+              <img src="public/assets/icon/graduation-cap.svg" alt="Graduation Cap">
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects">
+      <div class="container">
+
+        <div class="projects__header">
+          <div class="projects__label">PROJECTS</div>
+          <h2 class="heading-2 projects__title">Overview of <span class="projects__highlight">work</span></h2>
+        </div>
+
+        <div class="projects__grid">
+
+          <!-- Card 1 -->
+          <article class="project-card">
+            <div class="project-card__thumbnail">
+              <a href="#" class="project-card__link" aria-label="View Nimbus Analytics">
+                <i class='bx bx-link-external'></i>
+              </a>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__name">Nimbus Analytics</h3>
+              <p class="project-card__desc">Realtime product analytics platform processing 5M events/day with sub-second
+                dashboards.</p>
+              <div class="project-card__tags">
+                <span class="project-card__tag">HTML</span>
+                <span class="project-card__tag">CSS</span>
+                <span class="project-card__tag">JavaScript</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="project-card">
+            <div class="project-card__thumbnail">
+              <a href="#" class="project-card__link" aria-label="View Loop Finance">
+                <i class='bx bx-link-external'></i>
+              </a>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__name">Loop Finance</h3>
+              <p class="project-card__desc">Personal finance app with AI categorization and forecasting. 50k+ active
+                users.</p>
+              <div class="project-card__tags">
+                <span class="project-card__tag">HTML</span>
+                <span class="project-card__tag">Tailwind</span>
+                <span class="project-card__tag">JavaScript</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+      <div class="container contact__container">
+        <!-- Left side -->
+        <div class="contact__content">
+          <div class="contact__label">CONTACT</div>
+          <h2 class="heading-2 contact__title">Let’s build<br>something <span class="contact__highlight">great</span>
+          </h2>
+          <p class="body-regular contact__desc">Have a project in mind, or just want to say hi? Drop me a line — inbox
+            is always open.</p>
+
+          <address>
+            <ul class="contact__info">
+              <li class="contact__info-item">
+                <div class="contact__icon"><i class='bx bx-envelope'></i></div>
+                <span class="contact__info-text">johndoe@gmail.com</span>
+              </li>
+              <li class="contact__info-item">
+                <div class="contact__icon"><i class='bx bx-phone'></i></div>
+                <span class="contact__info-text">+62 092-7645-9999</span>
+              </li>
+              <li class="contact__info-item">
+                <div class="contact__icon"><i class='bx bx-map'></i></div>
+                <span class="contact__info-text">Indonesia, Special Region of Yogyakarta</span>
+              </li>
+            </ul>
+          </address>
+        </div>
+
+        <!-- Right side -->
+        <div class="contact__form-wrapper">
+          <form class="contact__form">
+            <div class="contact__form-row">
+              <div class="contact__form-group">
+                <label for="name" class="contact__label-text">Name</label>
+                <input type="text" id="name" class="contact__input" placeholder="Your Name">
+              </div>
+              <div class="contact__form-group">
+                <label for="email" class="contact__label-text">Email</label>
+                <input type="email" id="email" class="contact__input" placeholder="you@example.com">
+              </div>
+            </div>
+
+            <div class="contact__form-group">
+              <label for="subject" class="contact__label-text">Subject</label>
+              <input type="text" id="subject" class="contact__input" placeholder="Project Inquiry">
+            </div>
+
+            <div class="contact__form-group">
+              <label for="message" class="contact__label-text">Message</label>
+              <textarea id="message" class="contact__textarea" placeholder="Tell me about your project..."></textarea>
+            </div>
+
+            <button type="submit" class="btn contact__submit">Send Message <i class='bx bx-send'></i></button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__container">
+      <div class="footer__main">
+        <div class="footer__brand">
+          <h2 class="footer__logo">My.Portofolio</h2>
+          <p class="footer__brand-desc">Web developer for creating innovative digital solution.</p>
+        </div>
+
+        <div class="footer__links">
+          <h3 class="footer__title">Quick Links</h3>
+          <ul class="footer__list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#projects">Projects</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__connect">
+          <h3 class="footer__title">Connect</h3>
+          <div class="footer__socials">
+            <a href="#" class="footer__social-link" aria-label="GitHub">
+              <i class='bx bxl-github'></i>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="LinkedIn">
+              <i class='bx bxl-linkedin'></i>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="Email">
+              <i class='bx bx-envelope'></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container">
+        <p class="footer__copy"><i class='bx bx-copyright'></i> Amikom Computer Club
+          2026
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="src/assets/js/main.js"></script>
+</body>
+
+</html>

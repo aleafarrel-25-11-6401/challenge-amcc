@@ -1,0 +1,83 @@
+/* Card Component */
+
+.card {
+  background-color: var(--color-surface);
+  border-radius: var(--radius-md);
+  padding: var(--space-24);
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow var(--transition-fast), transform var(--transition-fast);
+}
+
+.card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-4px);
+}
+
+.card__icon {
+  width: 48px;
+  height: 48px;
+  margin-bottom: var(--space-16);
+  color: var(--color-primary);
+}
+
+.card__title {
+  margin-bottom: var(--space-8);
+}
+
+.card__desc {
+  color: var(--color-text-secondary);
+  font-weight: var(--font-weight-medium);
+}
+
+/* Horizontal Variant for Skills */
+.card--horizontal {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: var(--space-24);
+  background-color: var(--color-surface-skills);
+  border: 1px solid rgba(20, 145, 240, 0.15);
+  box-shadow: 0px 4px 12px rgba(20, 145, 240, 0.3);
+}
+
+.card--horizontal img {
+  flex-shrink: 0;
+  border-radius: var(--radius-sm);
+  object-fit: contain;
+}
+
+.card--horizontal img.icon-css-shape {
+  border-radius: 0;
+}
+
+.card--horizontal img.icon-js-shape {
+  border-radius: 0;
+}
+
+.card--horizontal .card__desc {
+  margin: 0;
+  color: var(--color-text-primary);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .card {
+    padding: var(--space-20);
+  }
+
+  .card--horizontal {
+    padding: var(--space-24);
+    gap: var(--space-20);
+    border-radius: var(--radius-card);
+  }
+
+  .card--horizontal img {
+    width: 52px;
+    height: 52px;
+  }
+
+  .card__desc {
+    font-size: 15px;
+    line-height: 1.4;
+  }
+}
